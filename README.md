@@ -21,3 +21,4 @@ gate = AgentActionGate(
 
 print(gate.evaluate_step(current_confidence=0.60, external_load=1.0))  # Superposition open
 print(gate.evaluate_step(current_confidence=0.91, external_load=1.0))  # Event Horizon crossed -> then
+
